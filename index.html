@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Find free or low-cost legal help in New York City.">
+<title>NYC Legal Navigator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">⚖️ NYC Legal Navigator</div>
+  <select id="lang" aria-label="Language"></select>
+</header>
+<h1 id="t-title"></h1>
+<p class="sub" id="t-sub"></p>
+<p class="disc" id="t-disc"></p>
+
+<div class="box">
+  <input type="search" id="q">
+  <span class="lbl" id="t-need"></span>
+  <div class="chips" id="needs"></div>
+  <span class="lbl" id="t-boro"></span>
+  <div class="chips" id="boros"></div>
+</div>
+
+<div class="hot" id="hot"></div>
+<div class="count" id="count" aria-live="polite"></div>
+<div id="list"></div>
+<p class="note" id="note"></p>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
