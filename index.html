@@ -5,13 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Find free or low-cost legal help in New York City.">
 <title>NYC Legal Navigator</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#4169E1">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="logo">⚖️ NYC Legal Navigator</div>
-  <select id="lang" aria-label="Language"></select>
+  <a class="logo" href="index.html" aria-label="NYC Legal Navigator home"><img src="images/logo.svg" alt="" width="40" height="40"><span>NYC Legal Navigator</span></a>
+  <div class="hright">
+    <nav class="nav" aria-label="Main">
+      <a id="nav-home" href="index.html" aria-current="page">Home</a>
+      <a id="nav-about" href="about.html">About</a>
+    </nav>
+    <select id="lang" aria-label="Language"></select>
+  </div>
 </header>
 <h1 id="t-title"></h1>
 <p class="sub" id="t-sub"></p>
@@ -29,6 +41,10 @@
 <div class="count" id="count" aria-live="polite"></div>
 <div id="list"></div>
 <p class="note" id="note"></p>
+<footer class="sitefoot">
+  <p>Created by <strong>Sabbir Ahmed</strong></p>
+  <p>&copy; 2026 NYC Legal Navigator. All rights reserved.</p>
+</footer>
 </div>
 
 <script src="js/data.js"></script>

@@ -31,3 +31,34 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .btn{display:inline-block;padding:11px 16px;border-radius:10px;text-decoration:none;font-weight:700;border:2px solid var(--pri);color:var(--pri)}
 .btn.p{background:var(--pri);color:var(--priText)}
 .note{font-size:14px;color:var(--muted);margin:24px 0}
+
+/* Header logo, navigation and footer */
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.logo img{display:block;border-radius:10px;flex:none}
+.hright{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nav{display:flex;gap:4px}
+.nav a{padding:9px 14px;border-radius:999px;text-decoration:none;font-weight:700;color:var(--text)}
+.nav a:hover{background:var(--chip)}
+.nav a[aria-current=page]{background:var(--pri);color:var(--priText)}
+.nav a:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+@media (max-width:520px){
+ header{flex-direction:column;align-items:flex-start}
+ .hright{width:100%;justify-content:space-between}
+}
+.sitefoot{margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+.sitefoot p{margin:2px 0}
+.sitefoot strong{color:var(--text)}
+
+/* About page */
+.prose h2{font-size:22px;line-height:1.25;margin:26px 0 8px}
+.prose h2:first-child{margin-top:0}
+.prose p,.prose li{max-width:68ch}
+.prose p{margin:0 0 12px}
+.prose ul{margin:0 0 12px;padding-inline-start:22px}
+.prose li{margin-bottom:6px}
+.founder{display:flex;align-items:center;gap:16px;margin-top:16px}
+.founder h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 4px}
+.avatar{width:64px;height:64px;border-radius:50%;background:#4169E1;color:#E3E7ED;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
+.fname{font-size:22px;font-weight:800;margin:0;line-height:1.2}
+.frole{margin:2px 0 0;color:var(--muted)}
+.back{margin:20px 0 0}

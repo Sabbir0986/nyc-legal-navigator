@@ -1,21 +1,29 @@
 # NYC Legal Navigator
 
-A multilingual directory of free and low-cost legal help clinics in New York City. Visitors search by keyword, filter by kind of help and borough, and get directions or open each clinic's website. Languages: English, Español, 中文, Русский, العربية (right-to-left), Kreyòl ayisyen. Light and dark mode follow the visitor's system setting.
+A directory of free and low-cost legal help clinics in New York City. Visitors search by keyword, filter by kind of help and borough, and get directions or open each clinic's website. The website interface and help categories are available in English, Español, 中文, Русский, العربية (right-to-left), Kreyòl ayisyen. The languages each clinic offers for its services vary, and the site does not guarantee language support. Light and dark mode follow the visitor's system setting.
 
 This site is a directory and is not legal advice.
 
 ## Project layout
 
 ```
-index.html        Page structure
-css/style.css     All styling (light and dark themes)
-js/data.js        Data: search keywords (TAGS), clinic listings (C), translations (L)
-js/app.js         Search, filters, language switching, rendering
-.nojekyll         Tells GitHub Pages to serve files as-is
-CNAME.example     Template for your custom domain
+index.html              Homepage: search, filters, clinic directory
+about.html              About page, with the founder section
+css/style.css           All styling (light and dark themes, header, nav, footer, About page)
+js/data.js              Data: search keywords (TAGS), clinic listings (C), translations (L)
+js/app.js               Search, filters, language switching, rendering
+images/logo.svg         Logo (royal blue and light gray: scales of justice over the NYC skyline)
+images/logo.png         Logo, 512x512 PNG
+favicon.svg             Browser tab icon (modern browsers)
+favicon.ico             Browser tab icon (16, 32, 48 px)
+favicon-16x16.png       Browser tab icon
+favicon-32x32.png       Browser tab icon
+apple-touch-icon.png    Home-screen icon (180x180)
+CNAME                   Custom domain for GitHub Pages: nyclegalnavigator.com
+.nojekyll               Tells GitHub Pages to serve files as-is
 ```
 
-There is no build step, framework, package install or external service. There are no image or font files: the design uses system fonts and emoji. Directions use Google Maps links.
+There is no build step, framework, package install or external service. Fonts are system fonts. Directions use Google Maps links. The About page is in English; the homepage navigation labels follow the selected language.
 
 ## Run locally
 
@@ -34,12 +42,9 @@ then visit http://localhost:8000.
 - Add a language: add a new entry to `L` (set `rtl:1` for right-to-left).
 - Please confirm clinic names, addresses and websites before publishing; they were not independently verified.
 
-## Deploy with GitHub Pages and a custom domain
+## Deploy with GitHub Pages and the custom domain
 
-1. Create a GitHub repository and push these files to the `main` branch (files at the repository root).
-2. Repository **Settings → Pages**: set Source to **Deploy from a branch**, branch `main`, folder `/ (root)`. Save.
-3. Rename `CNAME.example` to `CNAME` and put your domain on one line (for example `www.yourdomain.org`). Commit it. Or set the domain under Settings → Pages → Custom domain.
-4. At your DNS provider:
-   - Subdomain (`www`): add a **CNAME** record pointing to `<your-username>.github.io`.
-   - Apex domain (`yourdomain.org`): add **A** records for `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (check GitHub's current list in their docs).
-5. Wait for DNS to update, then tick **Enforce HTTPS** in Settings → Pages.
+1. Replace the files in your repository with the contents of this folder (keep everything at the repository root, including `CNAME`) and commit to `main`.
+2. Repository **Settings → Pages**: Source is **Deploy from a branch**, branch `main`, folder `/ (root)`. The custom domain should read `nyclegalnavigator.com`.
+3. DNS stays as you already set it up. Keep **Enforce HTTPS** ticked.
+4. After GitHub finishes deploying (usually a minute or two), hard-refresh. Browsers cache favicons for a long time, so the new tab icon can take a while to appear.

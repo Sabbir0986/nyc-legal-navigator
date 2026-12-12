@@ -26,6 +26,7 @@ function render(){
   document.documentElement.dir=t.rtl?"rtl":"ltr";
   $("t-title").textContent=t.title;$("t-sub").textContent=t.sub;$("t-disc").textContent=t.dt;
   $("q").placeholder=t.ph;$("t-need").textContent=t.need;$("t-boro").textContent=t.boro;
+  $("nav-home").textContent=t.home;$("nav-about").textContent=t.about;
   $("hot").innerHTML=t.hot;$("note").textContent=t.note;
   chips();renderList();
 }
